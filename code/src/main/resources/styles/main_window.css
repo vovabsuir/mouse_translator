@@ -1,0 +1,86 @@
+.root {
+    -fx-background-color: linear-gradient(to bottom, #f5f7fa, #c3cfe2);
+    -fx-padding: 20;
+}
+.title {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+}
+
+.button {
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-padding: 10 20;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 5, 0, 0, 2);
+}
+.button:hover {
+    -fx-background-color: #2980b9;
+}
+
+.section-title {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #34495e;
+    -fx-padding: 10 0 5 0;
+}
+.label {
+    -fx-text-fill: #2c3e50;
+    -fx-font-weight: bold;
+}
+
+.combo-box, .spinner, .text-field {
+    -fx-background-radius: 4;
+    -fx-border-radius: 4;
+    -fx-border-color: #bdc3c7;
+    -fx-padding: 5;
+}
+.check-box {
+    -fx-text-fill: #2c3e50;
+}
+
+.scroll-pane {
+    -fx-background-color: transparent;
+    -fx-border-color: #dcdde1;
+    -fx-border-radius: 10;
+}
+.scroll-pane > .viewport {
+    -fx-background-color: rgba(255, 255, 255, 0.8);
+}
+
+.tab-pane {
+    -fx-background-color: rgba(255, 255, 255, 0.9);
+    -fx-background-radius: 5;
+    -fx-padding: 10;
+}
+.tab {
+    -fx-background-color: #ecf0f1;
+    -fx-background-radius: 5 5 0 0;
+}
+.tab:selected {
+    -fx-background-color: #3498db;
+}
+.tab:selected .tab-label {
+    -fx-text-fill: white;
+}
+
+.control-panel {
+    -fx-background-color: rgba(255, 255, 255, 0.8);
+    -fx-background-radius: 5;
+    -fx-padding: 10;
+    -fx-spacing: 10;
+}
+
+.notification {
+    -fx-background-color: rgba(46, 204, 113, 0.9);
+    -fx-text-fill: white;
+    -fx-padding: 8 15;
+    -fx-background-radius: 4;
+}
+
+.separator {
+    -fx-background-color: #ecf0f1;
+    -fx-padding: 1;
+}
